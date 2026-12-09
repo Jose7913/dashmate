@@ -3,9 +3,11 @@
   "short_name": "DashMate",
   "description": "틈새 시간, 친구와 같이 운동",
   "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#F6F7FB",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#F4F5FA",
   "theme_color": "#FF5A36",
+  "orientation": "portrait",
   "lang": "ko",
   "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
 }
